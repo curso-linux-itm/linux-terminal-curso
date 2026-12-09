@@ -181,7 +181,9 @@ pwd
 # /home/juan/Documentos
 ```
 
+```bash
 cd ..
+```
 
 ```bash
 pwd
@@ -269,7 +271,9 @@ cd Documentos
 pwd # /home/usuario/Documentos
 ```
 
+```bash
 cd ..
+```
 
 ```bash
 pwd # /home/usuario
@@ -421,7 +425,9 @@ pwd
 pwd
 ```
 
+```bash
 cd ..
+```
 
 ```bash
 pwd
@@ -464,7 +470,9 @@ pwd
 ls
 ```
 
+```bash
 cd ..
+```
 
 ```bash
 pwd

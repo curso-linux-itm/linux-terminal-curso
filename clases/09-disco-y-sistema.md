@@ -131,7 +131,9 @@ Salida típica:
 
 2.5G .
 
-\# du -sh \*
+```bash
+# du -sh *
+```
 
 1.5G Videos
 

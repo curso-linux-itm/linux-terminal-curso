@@ -109,7 +109,9 @@ Espacio → Actualizar manual
 
 Instalación:
 
-\# Ubuntu/Debian
+```bash
+# Ubuntu/Debian
+```
 
 ```bash
 sudo apt update && sudo apt install htop
@@ -223,7 +225,9 @@ kill -2 45678 # = Ctrl+C en ese ping
 
 FLUJOS CORRECTOS:
 
-\# ✅ FLUJO SUAVE → FUERZA
+```bash
+# ✅ FLUJO SUAVE → FUERZA
+```
 
 ```bash
 ps aux | grep calculadora # Encuentra PID
@@ -243,11 +247,15 @@ Qué hace: NO necesitas buscar PID, mata todos los procesos con ese nombre
 
 Sintaxis:
 
-pkill \[señal\] nombre_proceso
+```bash
+pkill [señal] nombre_proceso
+```
 
 Igual que kill pero mágico:
 
-\# LARGO con kill:
+```bash
+# LARGO con kill:
+```
 
 ```bash
 ps aux | grep firefox
@@ -301,7 +309,9 @@ Solo afecta procesos de TU terminal actual
 
 Trabajo = proceso hijo de tu terminal
 
-\# 1. Fondo DESDE inicio:
+```bash
+# 1. Fondo DESDE inicio:
+```
 
 ```bash
 ping google.com & # & = background
@@ -312,9 +322,10 @@ ping google.com
 
 Ctrl+Z \# Pausa ping
 
-\# \[1\]+ Stopped ping google.com
-
-\# 3. Ver trabajos:
+```bash
+# [1]+ Stopped ping google.com
+# 3. Ver trabajos:
+```
 
 ```bash
 jobs
@@ -359,7 +370,9 @@ pkill -9 calculadora # Fuerza por nombre
 
 Ejemplo 3: Servidor web
 
-\# Nginx necesita nueva config
+```bash
+# Nginx necesita nueva config
+```
 
 ```bash
 pkill -1 nginx # Recarga suave
@@ -380,7 +393,9 @@ kill %1 # Mata solo ping 1
 
 EJERCICIO PRÁCTICO FINAL
 
-\# 1. Instala htop
+```bash
+# 1. Instala htop
+```
 
 ```bash
 sudo apt install htop
@@ -506,7 +521,9 @@ Para este ejercicio necesitarás abrir dos terminales o pestañas.
 
 - Ejecuta estos comandos y toma captura de los resultados:
 
-\# 1. Simular servidor (SIGHUP -1)
+```bash
+# 1. Simular servidor (SIGHUP -1)
+```
 
 ```bash
 sleep 1000 &

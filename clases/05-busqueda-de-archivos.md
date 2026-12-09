@@ -102,7 +102,9 @@ find . -type f -size +10M
 
 Ejemplos prácticos:
 
-\# Buscar todos los .txt en directorio actual y subdirectorios
+```bash
+# Buscar todos los .txt en directorio actual y subdirectorios
+```
 
 ```bash
 find . -name "*.txt"
@@ -148,7 +150,9 @@ Actualizar base de datos (solo si es necesario):
 sudo updatedb
 ```
 
+```bash
 locate patrón
+```
 
 sudo updatedb actualiza la base de datos local de locate llamada mlocate.db.
 
@@ -156,7 +160,9 @@ locate "patrón" → devuelve TODAS las rutas de archivos que contengan ese text
 
 Comparación práctica
 
-\# Preparar archivos de prueba
+```bash
+# Preparar archivos de prueba
+```
 
 ```bash
 mkdir -p prueba_find/{docs,imagenes}
@@ -190,7 +196,9 @@ find . -name "*.txt"
 
 Ejemplo 2 – Filtrar por tipo y tamaño
 
-\# Solo archivos (no directorios)
+```bash
+# Solo archivos (no directorios)
+```
 
 ```bash
 find . -type f
@@ -202,7 +210,9 @@ find . -type f -size +100k
 
 Ejemplo 3 – Combinar con navegación
 
-\# Buscar y mover resultado
+```bash
+# Buscar y mover resultado
+```
 
 ```bash
 find . -name "clase*.txt"
@@ -213,7 +223,9 @@ ls backup/
 
 Ejemplo 4 – locate en acción
 
-\# Buscar dónde está nano en el sistema
+```bash
+# Buscar dónde está nano en el sistema
+```
 
 ```bash
 locate nano

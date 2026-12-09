@@ -273,7 +273,9 @@ df -hT
 cd ~
 ```
 
+```bash
 du -sh .
+```
 
 ```bash
 du -sh *

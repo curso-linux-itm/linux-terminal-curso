@@ -40,9 +40,10 @@ nano ~/hola.sh
 
 B. Escribir el contenido (Explicación línea por línea):
 
-\#!/bin/bash
-
-\# ^ ESTO ES EL SHEBANG. Indica que usaremos BASH para interpretar el código.
+```bash
+#!/bin/bash
+# ^ ESTO ES EL SHEBANG. Indica que usaremos BASH para interpretar el código.
+```
 
 ```bash
 echo "Hola mundo"
@@ -98,7 +99,9 @@ Salida: /bin/bash^M: bad interpreter: No such file or directory Explicación: Li
 
 C. La Solución:
 
+```bash
 dos2unix ~/error.sh
+```
 
 ```bash
 ./error.sh
@@ -118,9 +121,10 @@ nano ~/estado_sistema.sh
 
 B. Código (Copia y pega con atención):
 
-\#!/bin/bash
-
-\# 1. DEFINICIÓN DE VARIABLES (Datos y Colores)
+```bash
+#!/bin/bash
+# 1. DEFINICIÓN DE VARIABLES (Datos y Colores)
+```
 
 ```bash
 USUARIO=$USER # Variable de entorno (ya existe)

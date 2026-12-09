@@ -308,7 +308,9 @@ cp -riv original.txt copia_segura.txt
 
 Ejemplo 2 – Mover y renombrar
 
-\# Mover archivo
+```bash
+# Mover archivo
+```
 
 ```bash
 cp original.txt ../backup/
@@ -341,7 +343,9 @@ rm -riv carpeta_con_contenido/
 
 Ejemplo 5 – Comparación cp vs mv en acción
 
-\# Preparar archivos
+```bash
+# Preparar archivos
+```
 
 ```bash
 touch archivo1.txt archivo2.txt
@@ -508,7 +512,9 @@ ls -l *.txt
 
 - Elimina el archivo que acabas de renombrar:
 
+```bash
 cd ..
+```
 
 ```bash
 rm copias/archivo1_renombrado.txt

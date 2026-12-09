@@ -40,7 +40,9 @@ Para: ubicarte y crear archivos de prueba.
 
 - Ejemplo:
 
-echo "línea 1" \> prueba.txt
+```bash
+echo "línea 1" > prueba.txt
+```
 
 ```bash
 cat prueba.txt
@@ -61,9 +63,10 @@ cat prueba.txt
 echo "Hola mundo" # imprime en pantalla
 ```
 
-echo "Línea 1" \> archivo.txt \# guarda en archivo (sobrescribe)
-
-echo "Línea 2" \>\> archivo.txt \# agrega al final (\>\> no sobrescribe)
+```bash
+echo "Línea 1" > archivo.txt # guarda en archivo (sobrescribe)
+echo "Línea 2" >> archivo.txt # agrega al final (>> no sobrescribe)
+```
 
 ```bash
 cat archivo.txt
@@ -79,9 +82,10 @@ cat archivo.txt
 
 - Ejemplo:
 
-echo "Primera línea" \> log.txt
-
-echo "Segunda línea" \>\> log.txt
+```bash
+echo "Primera línea" > log.txt
+echo "Segunda línea" >> log.txt
+```
 
 ```bash
 cat log.txt
@@ -101,9 +105,10 @@ grep "TEXTO" ARCHIVO
 
 Casos:
 
-\# Crear archivo de prueba
-
-echo -e "ERROR conexión\nINFO servidor\nERROR disco" \> log.txt
+```bash
+# Crear archivo de prueba
+echo -e "ERROR conexión\nINFO servidor\nERROR disco" > log.txt
+```
 
 ```bash
 grep "ERROR" log.txt
@@ -191,7 +196,9 @@ cd datos/
 # echo + redirección
 ```
 
-echo "ERROR conexión fallida" \> log.txt
+```bash
+echo "ERROR conexión fallida" > log.txt
+```
 
 ```bash
 echo "INFO servidor OK" >> log.txt
@@ -220,7 +227,9 @@ grep -r "ERROR" . # recursivo
 
 Ejemplo 4 – Pipeline paso a paso
 
-\# Contar errores
+```bash
+# Contar errores
+```
 
 ```bash
 grep "ERROR" log.txt | wc -l
@@ -233,7 +242,9 @@ grep "ERROR" log.txt | sort | uniq
 
 Ejemplo 5 – Combinar con Clases anteriores
 
+```bash
 cd ..
+```
 
 ```bash
 pwd # /home/usuario/curso_linux/clase6/

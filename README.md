@@ -83,7 +83,7 @@ Material de un curso de **30 horas** impartido en el **Instituto Tecnológico de
 1. Ten a mano una máquina con Ubuntu (instalada, en **VirtualBox** o con **WSL** en Windows).
 2. Sigue las clases **en orden**: cada una se apoya en la anterior.
 3. **Escribe los comandos tú mismo**, no copies y pegues. Se aprende con los dedos.
-4. Haz las prácticas y los quizzes del final de cada clase antes de pasar a la siguiente.
+4. Haz las prácticas y los ejercicios de cada clase antes de pasar a la siguiente.
 
 > ⚠️ Algunos comandos (`rm`, `chmod`, `sudo`...) pueden borrar o romper cosas. Practica en una **máquina virtual** o en una carpeta de pruebas.
 

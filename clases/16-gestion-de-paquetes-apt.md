@@ -206,7 +206,9 @@ sudo apt upgrade
 
 Ejemplo 2: Instalar software nuevo
 
-\# Buscar
+```bash
+# Buscar
+```
 
 ```bash
 apt search htop

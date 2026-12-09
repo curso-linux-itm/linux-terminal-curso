@@ -460,7 +460,9 @@ Permission denied
 
 Ejemplo 2: Hacer un script ejecutable
 
-echo 'echo "¡Funciona!"' \> prueba.sh
+```bash
+echo 'echo "¡Funciona!"' > prueba.sh
+```
 
 Crea un archivo llamado prueba.sh
 

@@ -105,7 +105,9 @@ ls -lh prueba.tar.gz
 
 Ejemplo 2: Diferentes formatos
 
-\# gz (rápido)
+```bash
+# gz (rápido)
+```
 
 ```bash
 tar -czvf prueba-gz.tar.gz -C ~ prueba-compresion
@@ -120,7 +122,9 @@ ls -lh prueba.zip
 
 Ejemplo 3: Extraer con control
 
-\# Extraer en lugar específico
+```bash
+# Extraer en lugar específico
+```
 
 ```bash
 mkdir ~/extraccion
@@ -133,7 +137,9 @@ unzip -l prueba.zip
 
 Ejemplo 4: Uso práctico – Backup
 
-\# Backup home (¡cuidado con tamaño!)
+```bash
+# Backup home (¡cuidado con tamaño!)
+```
 
 ```bash
 tar -czvf ~/backup-home-$(date +%Y%m%d).tar.gz -C ~ Documentos Escritorio
@@ -143,7 +149,9 @@ ls -lh ~/backup-home-*.tar.gz
 
 Ejemplo 5: Restaurar desde backup
 
-\# Supongamos que tienes backup viejo
+```bash
+# Supongamos que tienes backup viejo
+```
 
 ```bash
 mkdir ~/recuperacion

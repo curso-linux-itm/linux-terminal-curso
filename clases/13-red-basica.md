@@ -166,7 +166,9 @@ Ejemplos encadenados
 
 Ejemplo 1: Diagnóstico completo de conectividad
 
-\# 1. Tu IP y gateway
+```bash
+# 1. Tu IP y gateway
+```
 
 ```bash
 ip a | grep "inet "
@@ -191,12 +193,13 @@ Ejemplo 2: ¿Por dónde sale mi tráfico?
 
 tracepath google.com
 
-\# O si no tienes traceroute:
+```bash
+# O si no tienes traceroute:
+```
 
 tracepath 8.8.8.8
 
 Ejemplo 3: Resolver DNS manual
-
 
 host google.com
 
@@ -206,7 +209,9 @@ Ejemplo 4: Problema típico diagnosticado
 
 `ping google.com` → no responde
 
+```bash
 ping 8.8.8.8 → sí responde
+```
 
 ➡️ Problema de DNS
 

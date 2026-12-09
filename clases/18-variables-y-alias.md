@@ -34,14 +34,16 @@ echo "Tu hogar es: $HOME" # Muestra la ruta de tu carpeta personal
 echo "Terminal en uso: $SHELL" # Muestra la ruta del intérprete (bash)
 ```
 
-echo "Ruta de búsqueda: \$PATH" \# Directorios donde Linux busca comandos
+```bash
+echo "Ruta de búsqueda: $PATH" # Directorios donde Linux busca comandos
+```
 
 Regla: Siempre usa \$ para llamar a la variable. Sin el \$, Linux cree que es solo texto normal.
 
 Ejemplos:
 
 Pregunta 1: ¿Qué comando muestra SOLO tu nombre de usuario?
-Respuesta: echo \$USER
+Respuesta: `echo $USER`
 
 Pregunta 2: Si tecleas echo \$HOME, ¿qué esperas ver? (Pide que lo ejecuten)
 Respuesta: /home/\[su_usuario\] como /home/juan
@@ -50,7 +52,7 @@ Pregunta 3: ¿Qué hace echo \$PATH? ¿Es útil para sysadmin?
 Respuesta: Muestra rutas donde busca comandos; sí, para diagnosticar "command not found"
 
 Pregunta 4: Escribe UN comando que muestre usuario + fecha en UNA línea.
-Respuesta: echo "Usuario: \$USER - \$(date +%H:%M)"
+Respuesta: `echo "Usuario: $USER - $(date +%H:%M)"`
 
 Pregunta 5: ¿Por qué falla echo USER (sin \$)?
 Respuesta: Linux busca comando "USER", no variable
@@ -80,13 +82,13 @@ NOMBRE = "Juan" (Error: Linux pensará que NOMBRE es un comando)
 Ejemplos:
 
 Pregunta 6: Crea una variable MAESTRO="Carlos" y muéstrala. (Ejecutar en vivo)
-Respuesta: MAESTRO="Carlos" && echo \$MAESTRO
+Respuesta: `MAESTRO="Carlos" && echo $MAESTRO`
 
 Pregunta 7: ¿Por qué falla MAESTRO = "Carlos"? Escribe la forma correcta.
 Respuesta: Espacios alrededor =; correcto: MAESTRO="Carlos"
 
 Pregunta 8: Guarda TU IP en variable IP y muéstrala: IP=\_\_\_
-Respuesta: IP=\$(hostname -I) && echo \$IP
+Respuesta: `IP=$(hostname -I) && echo $IP`
 
 ### BLOQUE 3: Script con Variables (Práctica Real)
 
@@ -96,9 +98,10 @@ Vamos a unificar todo en un archivo ejecutable.
 
 2\. Contenido del script:
 
-\#!/bin/bash \# Indica que el script usa Bash
-
-\# --- Variables Propias ---
+```bash
+#!/bin/bash # Indica que el script usa Bash
+# --- Variables Propias ---
+```
 
 ```bash
 TEMA="Variables y Alias" # Definimos el tema
@@ -107,7 +110,9 @@ ESTUDIANTE=$USER # Copiamos una variable de entorno a una propia
 IP=$(hostname -I) # Guarda tu dirección IP local
 ```
 
-\# --- Mostrar Reporte ---
+```bash
+# --- Mostrar Reporte ---
+```
 
 ```bash
 echo "============================="
@@ -123,7 +128,9 @@ echo "============================="
 chmod +x ~/clase18-vars.sh # Da permiso de ejecución
 ```
 
-dos2unix ~/clase18-vars.sh \# Limpia formatos de Windows si existen
+```bash
+dos2unix ~/clase18-vars.sh # Limpia formatos de Windows si existen
+```
 
 ```bash
 ./clase18-vars.sh # Ejecuta el script
@@ -163,10 +170,10 @@ source ~/.bashrc # Recarga el archivo sin cerrar la terminal
 Ejemplos:
 
 Pregunta 11: Crea alias rapido='ls -la' y prueba. ¿Funciona rapido?
-Respuesta: alias rapido='ls -la' → rapido
+Respuesta: `alias rapido='ls -la' → rapido`
 
 Pregunta 12: Haz ll permanente. Escribe los 2 comandos.
-Respuesta: echo 'alias ll="ls -la"' \>\> ~/.bashrc → source ~/.bashrc
+Respuesta: `echo 'alias ll="ls -la"' >> ~/.bashrc → source ~/.bashrc`
 
 Pregunta 13: Abre NUEVA terminal. ¿Funciona ll? ¿Por qué?
 Respuesta: Sí, porque .bashrc permanente
@@ -207,7 +214,9 @@ PASO 2: Crear el Script de Bienvenida
 
 Instrucción: Crea un script llamado bienvenida.sh usando nano con el siguiente contenido:
 
-\#!/bin/bash
+```bash
+#!/bin/bash
+```
 
 ```bash
 NOMBRE="Tu_Nombre_Aqui"
@@ -229,7 +238,7 @@ Queremos que el comando se llame simplemente “hola”.
 
 1.  Pregunta: Completa el comando para guardar el alias dentro del archivo .bashrc:
 
-Respuesta Correcta: echo 'alias hola="~/bienvenida.sh"' \>\> ~/.bashrc
+Respuesta Correcta: `echo 'alias hola="~/bienvenida.sh"' >> ~/.bashrc`
 
 2.  Pregunta: ¿Qué comando usas para activar el alias sin cerrar la terminal?
 
@@ -253,7 +262,7 @@ Respuesta Correcta: Sirve para guardar un alias para siempre (es la "mochila" de
 
 2\. Reto Extra: Crea un alias temporal llamado “limpiar” que sirva para borrar todo lo que hay en la pantalla de la terminal.
 
-Respuesta Correcta: alias limpiar="clear"
+Respuesta Correcta: `alias limpiar="clear"`
 
 ---
 

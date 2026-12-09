@@ -111,7 +111,9 @@ usuario@IP:/ruta/archivo
 
 PASO 0: Preparar destino (UNA SOLA VEZ)
 
-\# EN MÁQUINA DESTINO:
+```bash
+# EN MÁQUINA DESTINO:
+```
 
 ```bash
 sudo apt update
@@ -160,7 +162,9 @@ ls ~/recibido/ # el archivo debe aparecer aquí
 
 Verificación PREVIA (siempre haz esto primero)
 
-\# 1. Ping conectividad
+```bash
+# 1. Ping conectividad
+```
 
 ```bash
 ping IP_DESTINO
@@ -211,7 +215,9 @@ curl -s https://httpbin.org/json # JSON respuesta
 
 Ejemplo 4: scp demo (local)
 
-\# Crear archivo de prueba
+```bash
+# Crear archivo de prueba
+```
 
 ```bash
 echo "Contenido secreto VM1" > ~/secreto.txt
@@ -230,7 +236,9 @@ scp ~/secreto.txt usuario@IPremota:/home/usuario/
 
 Ejemplo 5: Diagnóstico web
 
-\# Headers página real
+```bash
+# Headers página real
+```
 
 ```bash
 curl -I https://httpbin.org/html
@@ -319,7 +327,9 @@ host google.com
 
 - Descargaremos un archivo de prueba desde internet:
 
-\# 1. Descarga simple
+```bash
+# 1. Descarga simple
+```
 
 ```bash
 wget https://httpbin.org/json
@@ -337,7 +347,9 @@ ls -l ~/mi-json.json
 
 - Vamos a "hablar" con una página web sin navegador:
 
-\# 1. Ver solo los encabezados (Headers)
+```bash
+# 1. Ver solo los encabezados (Headers)
+```
 
 ```bash
 curl -I https://httpbin.org/html
@@ -353,7 +365,9 @@ curl https://httpbin.org/json | head -10
 
 - Simularemos una transferencia segura copiando un archivo a tu propia carpeta temporal (localhost):
 
-\# 1. Crear archivo
+```bash
+# 1. Crear archivo
+```
 
 ```bash
 echo "Mensaje prueba" > ~/scp-demo.txt

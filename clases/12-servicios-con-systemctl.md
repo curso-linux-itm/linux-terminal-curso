@@ -119,7 +119,9 @@ Ejemplos
 
 Ejemplo 1 – Revisar un servicio (SSH como ejemplo)
 
-\# 1. Ver estado actual
+```bash
+# 1. Ver estado actual
+```
 
 ```bash
 sudo systemctl status ssh
@@ -137,7 +139,9 @@ Interpretación:
 
 Ejemplo 2 – Reiniciar después de cambios
 
-\# Cambiaste configuración (por ejemplo de nginx)
+```bash
+# Cambiaste configuración (por ejemplo de nginx)
+```
 
 ```bash
 sudo systemctl restart nginx
@@ -149,7 +153,9 @@ Uso típico: cada vez que editas /etc/nginx/nginx.conf o config similar.
 
 Ejemplo 3 – Controlar arranque automático
 
-\# Ver estado de ssh
+```bash
+# Ver estado de ssh
+```
 
 ```bash
 sudo systemctl status ssh
@@ -165,7 +171,9 @@ Interpretación:
 
 Ejemplo 4 – Apagar y levantar un servicio para pruebas
 
-\# 1. Apagar servicio temporalmente
+```bash
+# 1. Apagar servicio temporalmente
+```
 
 ```bash
 sudo systemctl stop ssh
@@ -180,7 +188,9 @@ Este patrón sirve para “aislar” si un servicio está causando problemas.
 
 Ejemplo 5 – Checar servicios instalados
 
-\# Lista corta
+```bash
+# Lista corta
+```
 
 ```bash
 systemctl list-units --type=service | head

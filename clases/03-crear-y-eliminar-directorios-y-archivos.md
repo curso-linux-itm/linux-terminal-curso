@@ -128,7 +128,9 @@ rmdir NOMBRE_DIRECTORIO
 
 - Ejemplo:
 
+```bash
 cd ..
+```
 
 ```bash
 pwd # /home/juan/curso_linux/clase3/ejemplos

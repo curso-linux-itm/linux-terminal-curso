@@ -98,7 +98,9 @@ cat listado.txt
 
 - Ejemplo:
 
-echo "Nueva línea" \>\> listado.txt
+```bash
+echo "Nueva línea" >> listado.txt
+```
 
 ```bash
 cat listado.txt # ahora incluye la nueva línea al final
