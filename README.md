@@ -104,7 +104,7 @@ Curso impartido por:
 
 - **Martin Guadalupe Villanueva Reyes** — [@w0rmd4rk](https://github.com/w0rmd4rk) · autor y diseño de todo el material.
 - **Emmanuel Vega Duarte** — co-instructor, colaboró en la revisión del material e impartió parte de las clases.
-- **Jose Alberto Vazquez Flores** — co-instructor, colaboró en la revisión del material e impartió parte de las clases.
+- **Jose Alberto Velazquez Flores** — co-instructor, colaboró en la revisión del material e impartió parte de las clases.
 
 ## 📄 Licencia
 
