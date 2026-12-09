@@ -38,45 +38,45 @@ Material de un curso de **30 horas** impartido en el **Instituto Tecnológico de
 | # | Clase | Comandos / temas |
 |:-:|-------|------------------|
 | 1 | [Introducción y primeros comandos](clases/01-introduccion-y-primeros-comandos.md) | `whoami` `pwd` `ls` `clear` `uname` `history` |
-| 2 | [Navegación con rutas y `cd`](clases/02-navegacion-con-rutas-y-cd.md) | Árbol de directorios, rutas absolutas y relativas |
-| 3 | [Crear y eliminar directorios y archivos](clases/03-crear-y-eliminar-directorios-y-archivos.md) | `mkdir` `rmdir` `touch` `rm` `nano` |
+| 2 | [Navegación con rutas y `cd`](clases/02-navegacion-con-rutas-y-cd.md) | Rutas absolutas y relativas, `cd`, `pwd`, `ls` |
+| 3 | [Crear y eliminar directorios y archivos](clases/03-crear-y-eliminar-directorios-y-archivos.md) | `mkdir` `rmdir` `touch` `nano` |
 | 4 | [Copiar, mover y eliminar archivos](clases/04-copiar-mover-y-eliminar.md) | `cp` `mv` `rm` |
 
 ### 🔎 Bloque 2 · Texto y búsqueda
 
 | # | Clase | Comandos / temas |
 |:-:|-------|------------------|
-| 5 | [Búsqueda de archivos](clases/05-busqueda-de-archivos.md) | `find` `locate` `which` `whereis` |
-| 6 | [Filtros básicos de texto](clases/06-filtros-de-texto.md) | `cat` `head` `tail` `grep` `sort` `uniq` `wc` `cut` |
-| 7 | [Pipes y redirecciones](clases/07-pipes-y-redirecciones.md) | `|` `>` `>>` `2>` `tee` |
+| 5 | [Búsqueda de archivos](clases/05-busqueda-de-archivos.md) | `find` `locate` |
+| 6 | [Filtros básicos de texto](clases/06-filtros-de-texto.md) | `echo` `cat` `grep` `sort` `uniq` `wc` |
+| 7 | [Pipes y redirecciones](clases/07-pipes-y-redirecciones.md) | `\|` `>` `>>` `2>` `&>` |
 
 ### ⚙️ Bloque 3 · Administración del sistema
 
 | # | Clase | Comandos / temas |
 |:-:|-------|------------------|
-| 8 | [Procesos y recursos básicos](clases/08-procesos-y-recursos.md) | `ps` `top` `kill` `jobs` `free` |
-| 9 | [Información de disco y sistema](clases/09-disco-y-sistema.md) | `df` `du` `lsblk` `uptime` `free` |
-| 10 | [Usuarios, grupos y privilegios](clases/10-usuarios-grupos-y-privilegios.md) | `id` `sudo` `useradd` `passwd` `groups` |
-| 11 | [Permisos de archivos](clases/11-permisos-de-archivos.md) | `chmod` `chown` `chgrp` `umask` |
-| 12 | [Servicios básicos con `systemctl`](clases/12-servicios-con-systemctl.md) | `systemctl` `journalctl` |
+| 8 | [Procesos y recursos básicos](clases/08-procesos-y-recursos.md) | `ps` `top` `htop` `kill` `pkill` `jobs` `fg` `bg` |
+| 9 | [Información de disco y sistema](clases/09-disco-y-sistema.md) | `df` `du` `free` `uptime` |
+| 10 | [Usuarios, grupos y privilegios](clases/10-usuarios-grupos-y-privilegios.md) | `id` `who` `last` `su` `sudo` |
+| 11 | [Permisos de archivos](clases/11-permisos-de-archivos.md) | `ls -l` `chmod` `chown` |
+| 12 | [Servicios básicos con `systemctl`](clases/12-servicios-con-systemctl.md) | `systemctl` start, stop, restart, enable |
 
 ### 🌐 Bloque 4 · Red, archivos y paquetes
 
 | # | Clase | Comandos / temas |
 |:-:|-------|------------------|
-| 13 | [Red básica](clases/13-red-basica.md) | `ip` `ping` `ss` `curl` |
-| 14 | [Transferencia de archivos](clases/14-transferencia-de-archivos.md) | `scp` `rsync` `wget` `ssh` |
-| 15 | [Compresión y empaquetado](clases/15-compresion-y-empaquetado.md) | `tar` `gzip` `bzip2` `zip` `unzip` |
-| 16 | [Gestión de paquetes (`apt`)](clases/16-gestion-de-paquetes-apt.md) | `apt` `dpkg` |
+| 13 | [Red básica](clases/13-red-basica.md) | `ip` `ping` `traceroute` `nslookup` `dig` |
+| 14 | [Transferencia de archivos](clases/14-transferencia-de-archivos.md) | `wget` `curl` `scp` `ssh` |
+| 15 | [Compresión y empaquetado](clases/15-compresion-y-empaquetado.md) | `tar` `zip` `unzip` · gz y bz2 |
+| 16 | [Gestión de paquetes (`apt`)](clases/16-gestion-de-paquetes-apt.md) | `apt` update, install, remove, autoremove |
 
 ### 🤖 Bloque 5 · Scripts y automatización
 
 | # | Clase | Comandos / temas |
 |:-:|-------|------------------|
 | 17 | [Scripts básicos](clases/17-scripts-basicos.md) | `nano` `chmod +x` variables |
-| 18 | [Variables y alias](clases/18-variables-y-alias.md) | `export` `alias` `.bashrc` |
-| 19 | [Tareas programadas con `cron`](clases/19-tareas-programadas-con-cron.md) | `crontab` sintaxis y buenas prácticas |
-| 20 | [Proyecto final: TechCorp](clases/20-proyecto-final.md) | Monitoreo + backups automáticos |
+| 18 | [Variables y alias](clases/18-variables-y-alias.md) | Variables, `alias`, `.bashrc` |
+| 19 | [Tareas programadas con `cron`](clases/19-tareas-programadas-con-cron.md) | `crontab` y sintaxis de cron |
+| 20 | [Proyecto final: TechCorp](clases/20-proyecto-final.md) | Monitoreo + respaldos automáticos |
 
 ## 🚀 Cómo usar este material
 
