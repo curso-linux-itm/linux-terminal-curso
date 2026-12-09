@@ -251,8 +251,8 @@ Equivalencias:
 
 3. chown – Cambiar propietario/grupo
 
-  Solo necesitas sudo si NO eres el dueño actual del archivo
-o si quieres ponerlo a nombre de otro usuario
+  Para cambiar el dueño siempre necesitas sudo (un usuario normal no puede regalar sus archivos).
+Si eres el dueño, puedes cambiar el grupo sin sudo, pero solo a un grupo al que tú pertenezcas.
 
 En Linux cada archivo tiene:
 
@@ -485,16 +485,16 @@ Le agregas x solo al dueño
 
 ```bash
 ls -l prueba.sh
--rwxr-xr-x prueba.sh
+-rwxr--r-- prueba.sh
 ```
 
 Ahora:
 
 - dueño → rwx
 
-- grupo → r-x
+- grupo → r--
 
-- otros → r-x
+- otros → r--
 
 ```bash
 ./prueba.sh
