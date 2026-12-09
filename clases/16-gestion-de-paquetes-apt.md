@@ -59,105 +59,15 @@ sudo apt install nombre-paquete
 
 Tabla comandos clave
 
-<table>
-<colgroup>
-<col style="width: 27%" />
-<col style="width: 43%" />
-<col style="width: 29%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><blockquote>
-<p>Comando</p>
-</blockquote></th>
-<th><blockquote>
-<p>Función</p>
-</blockquote></th>
-<th><blockquote>
-<p>Ejemplo</p>
-</blockquote></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><blockquote>
-<p>apt update</p>
-</blockquote></td>
-<td><blockquote>
-<p>Actualiza lista paquetes <a href="https://blog.packagecloud.io/you-need-apt-get-update-and-apt-get-upgrade/">packagecloud</a></p>
-</blockquote></td>
-<td><blockquote>
-<p>sudo apt update</p>
-</blockquote></td>
-</tr>
-<tr class="even">
-<td><blockquote>
-<p>apt upgrade</p>
-</blockquote></td>
-<td><blockquote>
-<p>Instala actualizaciones <a href="https://itsfoss.com/apt-update-vs-upgrade/">itsfoss</a></p>
-</blockquote></td>
-<td><blockquote>
-<p>sudo apt upgrade -y</p>
-</blockquote></td>
-</tr>
-<tr class="odd">
-<td><blockquote>
-<p>apt autoremove</p>
-</blockquote></td>
-<td><blockquote>
-<p>Elimina dependencias huérfanas <a href="https://stackoverflow.com/questions/68635646/what-are-the-differences-between-apt-clean-remove-purge-etc-commands">stackoverflow</a></p>
-</blockquote></td>
-<td><blockquote>
-<p>sudo apt autoremove</p>
-</blockquote></td>
-</tr>
-<tr class="even">
-<td><blockquote>
-<p>apt autoclean</p>
-</blockquote></td>
-<td><blockquote>
-<p>Limpia caché obsoleto <a href="https://techpiezo.com/linux/difference-between-apt-clean-apt-autoclean-in-ubuntu/">techpiezo</a></p>
-</blockquote></td>
-<td><blockquote>
-<p>sudo apt autoclean</p>
-</blockquote></td>
-</tr>
-<tr class="odd">
-<td><blockquote>
-<p>apt clean</p>
-</blockquote></td>
-<td><blockquote>
-<p>Borra todo caché <a href="https://stackoverflow.com/questions/68635646/what-are-the-differences-between-apt-clean-remove-purge-etc-commands">stackoverflow</a></p>
-</blockquote></td>
-<td><blockquote>
-<p>sudo apt clean</p>
-</blockquote></td>
-</tr>
-<tr class="even">
-<td><blockquote>
-<p>df -h</p>
-</blockquote></td>
-<td><blockquote>
-<p>Uso disco humano <a href="https://forums.opensuse.org/t/hidden-files-df-command-shows-much-more-disk-usage-than-du-command/57436">opensuse</a></p>
-</blockquote></td>
-<td><blockquote>
-<p>df -h /</p>
-</blockquote></td>
-</tr>
-<tr class="odd">
-<td><blockquote>
-<p>neofetch</p>
-</blockquote></td>
-<td><blockquote>
-<p>Info sistema visual itsfoss+1</p>
-</blockquote></td>
-<td><blockquote>
-<p>neofetch</p>
-</blockquote></td>
-</tr>
-</tbody>
-</table>
+| Comando        | Función                        | Ejemplo             |
+|----------------|--------------------------------|---------------------|
+| `apt update` | Actualiza lista paquetes | `sudo apt update` |
+| `apt upgrade` | Instala actualizaciones | `sudo apt upgrade -y` |
+| `apt autoremove` | Elimina dependencias huérfanas | `sudo apt autoremove` |
+| `apt autoclean` | Limpia caché obsoleto | `sudo apt autoclean` |
+| `apt clean` | Borra todo caché | `sudo apt clean` |
+| `df -h` | Uso disco humano | `df -h /` |
+| `neofetch` | Info del sistema | `neofetch` |
 
 Ejemplos:
 
