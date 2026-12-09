@@ -102,7 +102,7 @@ Material de un curso de **30 horas** impartido en el **Instituto Tecnológico de
 
 Curso impartido por:
 
-- **Martin Guadalupe Villanueva Reyes** — [@w0rmd4rk](https://github.com/w0rmd4rk) · autor y diseñador de todo el material e instructor del curso.
+- **Martin Guadalupe Villanueva Reyes** — [@w0rmd4rk](https://github.com/w0rmd4rk) · autor y diseñador de todo el material, e impartió el curso.
 - **Emmanuel Vega Duarte** — co-instructor · colaboró en la revisión y exposición del curso.
 - **Jose Alberto Velazquez Flores** — co-instructor · colaboró en la revisión y exposición del curso.
 
