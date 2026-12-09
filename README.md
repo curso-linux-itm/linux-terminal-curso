@@ -17,7 +17,7 @@
 
 ## 📖 Sobre el curso
 
-Material de un curso de **30 horas** impartido en el **Instituto Tecnológico de Morelia** (febrero–marzo 2026). Está pensado para quien nunca ha abierto una terminal: cada clase explica **qué significa** el comando, **qué hace**, **para qué sirve** y trae **ejemplos y prácticas** para ejecutar en tu propio equipo.
+Material de un curso de **30 horas** impartido en el **Instituto Tecnológico de Morelia** a estudiantes de **Ingeniería en Tecnologías de la Información y Comunicaciones (ITICS)** (febrero–marzo 2026). Está pensado para quien nunca ha abierto una terminal: cada clase explica **qué significa** el comando, **qué hace**, **para qué sirve** y trae **ejemplos y prácticas** para ejecutar en tu propio equipo.
 
 > 💡 Todo está pensado para **Ubuntu**, pero casi todo funciona igual en Debian, Kali, Linux Mint y derivados.
 
